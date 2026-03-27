@@ -1,5 +1,5 @@
-document.addEventListener("DOMContentLoaded", function () {
-    console.log("Сайт загружен!!");
+import { initGallery } from './components/modal.js';
 
-    alert("Добро пожаловать в PhotoPortfolio!");
+document.addEventListener('DOMContentLoaded', () => {
+  initGallery();
 });
